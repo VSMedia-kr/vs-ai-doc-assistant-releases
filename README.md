@@ -33,9 +33,9 @@
 PowerShell에서 아래 명령을 실행해 나온 값이 릴리스의 `SHA256SUMS.txt`와 같은지 확인합니다.
 
 ```powershell
-Get-FileHash .\SquareMediaAIEditor-Setup-0.9.0.exe -Algorithm SHA256
+Get-FileHash .\SquareMediaAIEditor-Setup-0.10.0.exe -Algorithm SHA256
 ```
 
 ## 권리
 
-프로그램과 벤처스퀘어 로고, 발표 자료 배경의 권리는 (주)벤처스퀘어에 있습니다. 프로그램에 들어 있는 오픈 소스의 라이선스는 [THIRD-PARTY-LICENSES.txt](./THIRD-PARTY-LICENSES.txt)에 있습니다.
+프로그램과 벤처스퀘어 로고, 벤처스퀘어 디자인 스타일의 권리는 (주)벤처스퀘어에 있습니다. 프로그램에 들어 있는 오픈 소스의 라이선스는 [THIRD-PARTY-LICENSES.txt](./THIRD-PARTY-LICENSES.txt)에 있습니다.
