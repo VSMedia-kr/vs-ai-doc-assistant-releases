@@ -33,7 +33,7 @@
 PowerShell에서 아래 명령을 실행해 나온 값이 릴리스의 `SHA256SUMS.txt`와 같은지 확인합니다.
 
 ```powershell
-Get-FileHash .\SquareMediaAIEditor-Setup-0.10.0.exe -Algorithm SHA256
+Get-FileHash .\SquareMediaAIEditor-Setup-0.11.0.exe -Algorithm SHA256
 ```
 
 ## 권리
